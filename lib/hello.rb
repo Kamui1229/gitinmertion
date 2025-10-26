@@ -1,7 +1,7 @@
-puts "Hello, #{ARGV.first}!"
+require 'greeter'
 
-# Default is "World"
-#Author kamui (jn.audelo21@info.uas.edu.mx)
+# Default is World
 name = ARGV.first || "World"
 
-puts "Hello, #{name}!"
+greeter = Greeter.new(name)
+puts greeter.greet
